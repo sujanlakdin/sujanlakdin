@@ -14,6 +14,12 @@
   </p>
 </div>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sujanlakdin/sujanlakdin/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sujanlakdin/sujanlakdin/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/sujanlakdin/sujanlakdin/output/github-contribution-grid-snake.svg" />
+</picture>
+
 ## 👨‍💻 About Me
 
 Detail-oriented IT undergraduate and **ISTQB Certified Tester** passionate about software quality and reliable user experiences.
@@ -123,6 +129,10 @@ Detail-oriented IT undergraduate and **ISTQB Certified Tester** passionate about
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sujanlakdin&theme=transparent&hide_border=true&layout=compact&langs_count=8" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sujanlakdin&theme=react-dark&hide_border=true&area=true" alt="Animated GitHub activity graph" />
 </div>
 
 ---
